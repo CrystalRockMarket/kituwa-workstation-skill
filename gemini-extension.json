@@ -1,0 +1,10 @@
+{
+  "name": "kituwa-workstation",
+  "version": "1.0.0",
+  "description": "Kituwa MCP: one account for Drive, Office, media, mail, OCR, TTS and more, chained server-side.",
+  "mcpServers": {
+    "kituwa": {
+      "httpUrl": "https://mcp.kituwa.com/mcp"
+    }
+  }
+}

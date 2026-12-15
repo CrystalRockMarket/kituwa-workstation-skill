@@ -1,0 +1,9 @@
+{
+  "mcp": {
+    "kituwa": {
+      "type": "remote",
+      "url": "https://mcp.kituwa.com/mcp",
+      "enabled": true
+    }
+  }
+}

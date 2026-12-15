@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kituwa": {
+      "url": "https://mcp.kituwa.com/mcp",
+      "transport": "streamable-http"
+    }
+  }
+}
