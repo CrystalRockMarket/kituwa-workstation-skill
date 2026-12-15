@@ -18,7 +18,10 @@ instead of base64 blobs through the context window.
 
 - **Claude Code / agents:** copy `skills/kituwa-workstation/` into
   `.claude/skills/` (project) or `~/.claude/skills/` (user).
-- **Cursor:** copy `.cursor/rules/kituwa.mdc` into `.cursor/rules/`.
+- **Cursor:** copy `.cursor/rules/kituwa.mdc` into `.cursor/rules/`, or
+  install this repo as a Cursor plugin - `.cursor-plugin/plugin.json`
+  bundles that rule, the `skills/kituwa-workstation` skill and the
+  `mcp.json` Kituwa MCP server (`https://mcp.kituwa.com/mcp`).
 - **OpenCode / others:** point your agent at `SKILL.md` in this repo, or
   copy it into your skills directory.
 - **Any agent:** add the `CLAUDE.md` snippet (or `SKILL.md` contents) to

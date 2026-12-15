@@ -1,0 +1,32 @@
+{
+  "name": "kituwa-workstation",
+  "displayName": "Kituwa Workstation",
+  "version": "1.0.0",
+  "description": "Use Kituwa MCP as your cloud workstation: one free account for Drive, Office, media download, mail, contacts, CRM, invoices, TTS, render, QR, OCR and one-click apps, chained server-side with URLs and Drive file IDs instead of base64 through your context.",
+  "author": {
+    "name": "Kituwa"
+  },
+  "publisher": "Kituwa",
+  "homepage": "https://kituwa.com",
+  "repository": "https://github.com/CrystalRockMarket/kituwa-workstation-skill",
+  "license": "MIT",
+  "keywords": [
+    "kituwa",
+    "mcp",
+    "drive",
+    "office",
+    "ocr",
+    "tts",
+    "workstation"
+  ],
+  "category": "MCP Servers",
+  "tags": [
+    "mcp",
+    "cloud-workstation",
+    "documents",
+    "media"
+  ],
+  "rules": ".cursor/rules/kituwa.mdc",
+  "skills": "skills/kituwa-workstation",
+  "mcpServers": "mcp.json"
+}

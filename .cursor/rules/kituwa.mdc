@@ -2,6 +2,7 @@
 name: kituwa-workstation
 description: Use Kituwa MCP as your cloud workstation — one account for Drive, Office, media download, mail, contacts, CRM, invoices, TTS, render, QR and one-click apps. Chain tools server-side with URLs and Drive file IDs instead of shuffling base64 through your context. Use when a task needs files stored/shared, documents made or converted, media fetched, speech synthesized, OCR, or email/contacts handled inside Kituwa.
 license: MIT
+alwaysApply: false
 metadata:
   homepage: https://kituwa.com/llms.txt
 ---
